@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added more watch phrases from the "AI red flags" list: "That's not a ___ problem. It's a ___ problem." to §1; "That's the whole point." and "That's it. That's the post." to §2; one-word dramatic questions ("The best part?", "The truth?", "And honestly?") and fake secrets ("Here's what most people miss", "What nobody tells you", "the part no one will say out loud") to §4.
 - Tightened `SKILL.md` and `README.md` for clarity, concision, and readability. Reworded four "After" examples (§6, §13, §15, §25) so they read naturally and avoid stock academic phrasing.
 - Added "the part" as a stand-in to §4: "the hard part is X" stages X, and "the part that doesn't" or "the part worth sharing" points at something the text never names (#338).
 - `scripts/validate-package.py` now fails when a pattern number appears twice in `SKILL.md` or in the README tables. Before, the second one replaced the first and the check passed (#340).
